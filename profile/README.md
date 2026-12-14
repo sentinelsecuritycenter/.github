@@ -7,4 +7,4 @@
 
 Sentinel Security Center (SSC) checks your devices for known security issues and fixes them step by step, only with your approval.
 
-[serversecuritycenter.com](https://serversecuritycenter.com) · [hello@serversecuritycenter.com](mailto:hello@serversecuritycenter.com)
+[serversecuritycenter.com](https://sentinelsecuritycenter.com) · [hello@serversecuritycenter.com](mailto:hello@sentinelsecuritycenter.com)
